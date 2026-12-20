@@ -1,0 +1,407 @@
+[
+  {
+    "filename": "biogas.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 300636,
+    "original": "biogas.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "biomass-biogas.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 81769,
+    "original": "biomass-biogas.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "biomass-boiler.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 78414,
+    "original": "biomass-boiler.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "biomass-digester.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 71105,
+    "original": "biomass-digester.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "biomass-stove.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 89884,
+    "original": "biomass-stove.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "calrix-logo.png",
+    "format": "PNG",
+    "width": 703,
+    "height": 586,
+    "bytes": 120148,
+    "original": "calrix-logo.png",
+    "source": "Lovable preview"
+  },
+  {
+    "filename": "econishati-mark.png",
+    "format": "PNG",
+    "width": 584,
+    "height": 656,
+    "bytes": 155852,
+    "original": "econishati-mark.png",
+    "source": "Lovable preview"
+  },
+  {
+    "filename": "elec-accessories.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 141085,
+    "original": "elec-accessories.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "elec-distribution.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 133307,
+    "original": "elec-distribution.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "elec-installer.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 103782,
+    "original": "elec-installer.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "elec-sockets.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 15654,
+    "original": "elec-sockets.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "elec-switches.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 10114,
+    "original": "elec-switches.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "electrical-solutions.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 196128,
+    "original": "electrical-solutions.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "geo-binary.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 84533,
+    "original": "geo-binary.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "geo-double-flash.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 73909,
+    "original": "geo-double-flash.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "geo-dry-steam.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 76806,
+    "original": "geo-dry-steam.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "geo-flash.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 59211,
+    "original": "geo-flash.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "geo-site.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 194398,
+    "original": "geo-site.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "hero-banner.jpg",
+    "format": "JPEG",
+    "width": 1920,
+    "height": 1080,
+    "bytes": 292298,
+    "original": "hero-banner.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "product-accessories.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 105061,
+    "original": "product-accessories.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "product-battery.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 12734,
+    "original": "product-battery.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "product-controller.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 42954,
+    "original": "product-controller.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "product-inverter.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 31146,
+    "original": "product-inverter.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "product-panel.webp",
+    "format": "WEBP",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 37766,
+    "original": "product-panel.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "project-commercial.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 161647,
+    "original": "project-commercial.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "project-industrial.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 180838,
+    "original": "project-industrial.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "project-residential.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 191407,
+    "original": "project-residential.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "project-rural.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 196823,
+    "original": "project-rural.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-energy.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 110861,
+    "original": "solar-energy.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-panel-black.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 111250,
+    "original": "solar-panel-black.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-panel-hit.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 117054,
+    "original": "solar-panel-hit.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-panel-mono.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 121414,
+    "original": "solar-panel-mono.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-panel-poly.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 312610,
+    "original": "solar-panel-poly.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-water-heater.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 211912,
+    "original": "solar-water-heater.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "solar-water-pump.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 181487,
+    "original": "solar-water-pump.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "system-grid-connected.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 89368,
+    "original": "system-grid-connected.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "system-grid-tied-backup.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 95668,
+    "original": "system-grid-tied-backup.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "system-hybrid.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 195360,
+    "original": "system-hybrid.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "system-off-grid.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 120024,
+    "original": "system-off-grid.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "wind-energy.jpg",
+    "format": "JPEG",
+    "width": 1280,
+    "height": 896,
+    "bytes": 194891,
+    "original": "wind-energy.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "wind-hawt.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 39188,
+    "original": "wind-hawt.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "wind-installer.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 78730,
+    "original": "wind-installer.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "wind-vawt.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 103380,
+    "original": "wind-vawt.jpg",
+    "source": "Supplied archive"
+  },
+  {
+    "filename": "image-unavailable.svg",
+    "format": "SVG",
+    "width": 480,
+    "height": 300,
+    "bytes": 374,
+    "original": null,
+    "source": "New fallback illustration"
+  },
+  {
+    "filename": "project-industrial-preview.jpg",
+    "format": "JPEG",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 117581,
+    "original": "project-industrial-preview.jpg",
+    "source": "https://econishati.lovable.app/assets/project-industrial-4wCXKDoN.jpg"
+  }
+]
